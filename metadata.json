@@ -1,0 +1,6 @@
+{
+  "name": "Online Learning Management System",
+  "description": "A feature-rich Learning Management System with course creation, high-fidelity video streaming, interactive quizzes, automated certificate generation, a secure-looking payment gateway simulation, and an AI-powered personalized recommendation engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
